@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="whethers.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1><i class="fa-solid fa-cloud-sun"></i> Weather Dashboard</h1>
+
+            <button id="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </header>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="city-input"
+                placeholder="Enter city name">
+
+            <button id="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button id="location-btn">
+                <i class="fa-solid fa-location-crosshairs"></i>
+            </button>
+        </div>
+
+        <!-- Weather Card -->
+        <section class="weather-card">
+
+            <h2 id="city-name">City Name</h2>
+
+            <p id="date">Date & Time</p>
+
+            <img id="weather-icon" src="" alt="Weather Icon">
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="weather-condition">Weather Condition</p>
+
+        </section>
+
+        <!-- Weather Details -->
+        <section class="details">
+
+            <div class="detail-card">
+                <h3>Feels Like</h3>
+                <p id="feels-like">--°C</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Humidity</h3>
+                <p id="humidity">--%</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Wind Speed</h3>
+                <p id="wind">-- km/h</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Pressure</h3>
+                <p id="pressure">-- hPa</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Visibility</h3>
+                <p id="visibility">-- km</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Sunrise</h3>
+                <p id="sunrise">--:--</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Sunset</h3>
+                <p id="sunset">--:--</p>
+            </div>
+
+        </section>
+
+        <!-- Forecast -->
+        <section class="forecast">
+
+            <h2>5-Day Forecast</h2>
+
+            <div class="forecast-container">
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="weather.js"></script>
+
+</body>
+</html>
